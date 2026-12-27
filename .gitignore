@@ -6,3 +6,5 @@ uploads/
 *.log
 .idea/
 .vscode/
+
+integration-backups/

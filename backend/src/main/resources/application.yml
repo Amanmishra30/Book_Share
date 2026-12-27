@@ -5,8 +5,8 @@ spring:
     name: bookshare
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/bookshare}
-    username: postgres
-    password: 2170
+    username: ${DB_USER:bookshare}
+    password: ${DB_PASSWORD:bookshare}
   jpa:
     
     hibernate:
@@ -34,8 +34,12 @@ app:
     email: ${ADMIN_EMAIL:admin@bookshare.local}
     password: ${ADMIN_PASSWORD:Admin@12345}
   seed-demo: ${SEED_DEMO:true}
+  merlin:
+    base-url: ${MERLIN_API_URL:http://localhost:8000}
+    internal-token: ${MERLIN_INTERNAL_TOKEN:}
   trust:
     grace-days: 5          # days after return_due_at before a "not returned" report is allowed
     restriction-days: 14   # length of the temporary borrowing restriction (2nd valid report)
   cors:
     allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://localhost:3000,http://localhost}
+

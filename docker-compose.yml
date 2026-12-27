@@ -6,7 +6,9 @@ services:
     environment:
       POSTGRES_DB: bookshare
       POSTGRES_USER: bookshare
-      POSTGRES_PASSWORD: ${DB_PASSWORD:-bookshare}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-bookshare}
+    ports:
+      - "127.0.0.1:5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:
@@ -25,6 +27,8 @@ services:
       DB_URL: jdbc:postgresql://db:5432/bookshare
       DB_USER: bookshare
       DB_PASSWORD: ${DB_PASSWORD:-bookshare}
+      MERLIN_API_URL: http://host.docker.internal:8000
+      MERLIN_INTERNAL_TOKEN: ${MERLIN_INTERNAL_TOKEN:-}
       JWT_SECRET: ${JWT_SECRET:-change-me-please-use-a-long-random-secret-of-at-least-32-bytes}
       UPLOAD_DIR: /data/uploads
       STORAGE_TYPE: ${STORAGE_TYPE:-local}

@@ -5,6 +5,7 @@ import { Fireflies, Vines } from './Decor.jsx';
 
 const SIGNS = [
   ['/library', 'Library'],
+  ['/merlin', 'Merlin'],
   ['/marketplace', 'Marketplace'],
   ['/exchanges', 'My Exchanges'],
   ['/shelf', 'My Shelf'],

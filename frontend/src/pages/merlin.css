@@ -1,0 +1,317 @@
+.merlin-page {
+  width: 100%;
+  padding-bottom: 1rem;
+}
+
+.merlin-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 1rem 0 2rem;
+}
+
+.merlin-heading h1 {
+  margin: .35rem 0 .6rem;
+}
+
+.merlin-heading p {
+  color: var(--ink-soft);
+  max-width: 650px;
+  margin: 0;
+}
+
+.merlin-eyebrow {
+  color: var(--bark);
+  font-size: .76rem;
+  font-weight: 800;
+  letter-spacing: .17em;
+}
+
+.merlin-symbol {
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff2c8;
+  font-size: 3.5rem;
+  background: radial-gradient(circle at 35% 30%, #9db18a, #385747);
+  box-shadow: 0 0 0 9px rgba(169,193,161,.25), var(--shadow);
+}
+
+.merlin-layout {
+  display: grid;
+  grid-template-columns: minmax(230px, .75fr) minmax(0, 1.7fr);
+  gap: 1.2rem;
+  align-items: stretch;
+}
+
+.merlin-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .8rem;
+  background: linear-gradient(155deg, #fffdf5, #edf2e5);
+}
+
+.merlin-avatar {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font: 600 2rem var(--serif);
+  color: #fff4dc;
+  background: linear-gradient(145deg, #829b76, #385747);
+  border: 3px solid #e5d4aa;
+  box-shadow: var(--shadow-s);
+}
+
+.merlin-intro h2,
+.merlin-chat-heading h2 {
+  margin: 0;
+}
+
+.merlin-intro > p {
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.merlin-suggestions {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: .55rem;
+  margin-top: .8rem;
+}
+
+.merlin-suggestion {
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(255,255,255,.7);
+  color: var(--ink);
+  padding: .65rem .7rem;
+  cursor: pointer;
+  font: 600 .85rem var(--sans);
+}
+
+.merlin-suggestion span {
+  color: var(--moss-d);
+  margin-right: .25rem;
+}
+
+.merlin-suggestion:hover:not(:disabled) {
+  background: var(--mist);
+  border-color: var(--sage);
+}
+
+.merlin-suggestion:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.merlin-conversation {
+  min-width: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.merlin-chat-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .8rem;
+  padding: 1rem 1.2rem;
+  background: #f2ead8;
+  border-bottom: 1px solid var(--line);
+}
+
+.merlin-log {
+  height: 440px;
+  overflow-y: auto;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: .85rem;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(234,184,103,.13), transparent 60%),
+    #fbf8ed;
+}
+
+.merlin-welcome {
+  margin: auto;
+  max-width: 360px;
+  text-align: center;
+  color: var(--ink-soft);
+}
+
+.merlin-welcome-icon {
+  font-size: 2.8rem;
+  margin-bottom: .5rem;
+}
+
+.merlin-welcome h3 {
+  margin-bottom: .5rem;
+}
+
+.merlin-welcome p {
+  margin: 0;
+}
+
+.merlin-message {
+  max-width: 82%;
+  width: fit-content;
+  padding: .8rem 1rem;
+  border-radius: 17px;
+  box-shadow: var(--shadow-s);
+  overflow-wrap: anywhere;
+}
+
+.merlin-message p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.merlin-assistant {
+  align-self: flex-start;
+  background: #fff;
+  border: 1px solid #eee4cf;
+  border-radius: 17px 17px 17px 4px;
+}
+
+.merlin-user {
+  align-self: flex-end;
+  background: #dcebd5;
+  border-radius: 17px 17px 4px 17px;
+}
+
+.merlin-message-label {
+  display: block;
+  font-size: .72rem;
+  font-weight: 800;
+  color: var(--moss-d);
+  margin-bottom: .3rem;
+}
+
+.merlin-form {
+  display: flex;
+  gap: .65rem;
+  padding: .85rem;
+  border-top: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.merlin-form input {
+  min-width: 0;
+}
+
+.merlin-form button {
+  flex-shrink: 0;
+}
+
+.merlin-error {
+  margin: .7rem .85rem 0;
+}
+
+.merlin-recommendations {
+  margin-top: 2rem;
+}
+
+.merlin-book {
+  padding: 0;
+  overflow: hidden;
+}
+
+.merlin-book-cover {
+  min-height: 150px;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: .4rem;
+  text-align: center;
+  color: #fff4dc;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(235,207,147,.25), transparent 55%),
+    linear-gradient(145deg, #58765b, #294639);
+  border-bottom: 5px solid #b58b55;
+}
+
+.merlin-book-cover span {
+  font-size: 1.5rem;
+  color: #f4d99b;
+}
+
+.merlin-book-cover strong {
+  font: 600 1.3rem var(--serif);
+}
+
+.merlin-book-cover small {
+  color: #eee0c4;
+}
+
+.merlin-book-info {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .55rem;
+}
+
+.merlin-book-info h3,
+.merlin-book-info p {
+  margin: 0;
+}
+
+.merlin-book-description {
+  color: var(--ink-soft);
+  font-size: .88rem;
+}
+
+.merlin-footnote {
+  margin-top: 2rem;
+  text-align: center;
+  font: 1.25rem var(--hand);
+  color: var(--bark);
+}
+
+@media (max-width: 760px) {
+  .merlin-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .merlin-heading {
+    align-items: flex-start;
+  }
+
+  .merlin-symbol {
+    width: 65px;
+    height: 65px;
+    font-size: 2.4rem;
+  }
+
+  .merlin-log {
+    height: 380px;
+  }
+
+  .merlin-message {
+    max-width: 94%;
+  }
+}
+
+@media (max-width: 480px) {
+  .merlin-form {
+    flex-wrap: wrap;
+  }
+
+  .merlin-form button {
+    margin-left: auto;
+  }
+}

@@ -4,6 +4,7 @@ import Layout from './components/Layout.jsx';
 import Home from './Home.jsx';
 import { Login, Register } from './Auth.jsx';
 import Library from './pages/Library.jsx';
+import Merlin from './pages/Merlin.jsx';
 import BookDetail from './pages/BookDetail.jsx';
 import AddBook from './pages/AddBook.jsx';
 import MyShelf from './pages/MyShelf.jsx';
@@ -34,6 +35,7 @@ export default function App() {
         <Route path="login" element={<Login />} />
         <Route path="register" element={<Register />} />
         <Route path="library" element={p(<Library />)} />
+        <Route path="merlin" element={p(<Merlin />)} />
         <Route path="books/new" element={p(<AddBook />)} />
         <Route path="books/:id" element={p(<BookDetail />)} />
         <Route path="shelf" element={p(<MyShelf />)} />

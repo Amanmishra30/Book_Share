@@ -1,6 +1,7 @@
 package com.bookshare.web;
 
 import com.bookshare.domain.*;
+import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.validation.constraints.*;
 
 import java.math.BigDecimal;
@@ -81,4 +82,30 @@ public final class Dto {
                                  @NotNull Instant scheduledTime, @Min(2) @Max(12) int maxParticipants) { }
     public record ReadingRoomDto(Long id, String title, String description, Instant scheduledTime, int maxParticipants,
                                  UserSummary host, List<UserSummary> participants) { }
-}
+
+    // Merlin chat integration DTOs
+    public record MerlinMessage(
+            @NotBlank String role,
+            @NotBlank @Size(max = 4000) String content
+    ) { }
+
+    public record MerlinChatReq(
+            Long conversationId,
+            @NotEmpty @Size(max = 20) List<@jakarta.validation.Valid MerlinMessage> messages
+    ) { }
+
+    public record MerlinRecommendation(
+            @JsonProperty("book_id") Long bookId,
+            String title,
+            String author,
+            String genre,
+            String description,
+            boolean available
+    ) { }
+
+    public record MerlinChatResponse(
+            Long conversationId,
+            String answer,
+            List<MerlinRecommendation> recommendations
+    ) { }}
+
